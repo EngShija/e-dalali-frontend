@@ -1,0 +1,15 @@
+{
+  "@@locale": "sw",
+  "appTitle": "Edalali App",
+  "ownerMenu": "Menyu ya Mmiliki",
+  "dashboard": "Dashibodi",
+  "account": "Akaunti",
+  "manageListings": "Sakinisha nyumba",
+  "settings": "Mipangilio",
+  "darkMode": "Hali ya giza",
+  "customerMenu": "Menyu ya Mteja",
+  "listings": "Orodha",
+  "english": "Kiingereza",
+  "swahili": "Kiswahili",
+  "language": "Lugha"
+}

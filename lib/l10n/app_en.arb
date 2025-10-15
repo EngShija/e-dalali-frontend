@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "appTitle": "Edalali App",
+  "ownerMenu": "Owner Menu",
+  "dashboard": "Dashboard",
+  "account": "Account",
+  "manageListings": "Manage Listings",
+  "settings": "Settings",
+  "darkMode": "Dark mode",
+  "customerMenu": "Customer Menu",
+  "listings": "Listings",
+  "english": "English",
+  "swahili": "Swahili",
+  "language": "Language"
+}
