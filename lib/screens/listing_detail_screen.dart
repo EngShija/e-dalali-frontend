@@ -202,7 +202,7 @@ class _ImageGalleryState extends State<_ImageGallery> {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    return Column(      
       children: [
         Expanded(
           child: PageView.builder(
