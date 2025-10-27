@@ -4,7 +4,7 @@ class FadeOnHoverButton extends StatefulWidget {
   final Widget child;
   final VoidCallback? onPressed;
   final ButtonStyle? style;
-  const FadeOnHoverButton({Key? key, required this.child, this.onPressed, this.style}) : super(key: key);
+  const FadeOnHoverButton({super.key, required this.child, this.onPressed, this.style});
 
   @override
   State<FadeOnHoverButton> createState() => _FadeOnHoverButtonState();

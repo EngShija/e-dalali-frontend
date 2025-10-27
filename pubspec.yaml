@@ -27,7 +27,6 @@ environment:
 # dependencies can be manually updated by changing the version numbers below to
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
-  
 
 dependencies:
   flutter:
@@ -45,6 +44,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   shared_preferences: ^2.0.15
+  webview_flutter: ^4.0.7
 dev_dependencies:
   flutter_test:
     sdk: flutter

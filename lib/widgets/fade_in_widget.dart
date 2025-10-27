@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class FadeInWidget extends StatefulWidget {
   final Widget child;
   final Duration duration;
-  const FadeInWidget({Key? key, required this.child, this.duration = const Duration(milliseconds: 800)}) : super(key: key);
+  const FadeInWidget({super.key, required this.child, this.duration = const Duration(milliseconds: 800)});
 
   @override
   State<FadeInWidget> createState() => _FadeInWidgetState();

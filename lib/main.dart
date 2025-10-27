@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
             title: 'Edalali App',
             locale: localeProv.locale,
             supportedLocales: const [Locale('en'), Locale('sw')],
-            localizationsDelegates: [
+            localizationsDelegates: const [
               GlobalMaterialLocalizations.delegate,
               GlobalWidgetsLocalizations.delegate,
               GlobalCupertinoLocalizations.delegate,
